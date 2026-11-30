@@ -1,0 +1,9 @@
+[component]
+name = "sensor-manager"
+description = "Hardware sensor monitoring"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+category = "hardware"
+provides = ["sensors", "threshold-alerts"]
+depends = []
+entrypoint = "sigmaos-sensor-manager"
