@@ -43,9 +43,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     match args[1].as_str() {
         "sensors" => {
             for s in mgr.list_sensors() {
-                println!("{} [{}] {} enabled={} violations={}",
-                    s.id, s.sensor_type.as_str(), s.human_value(),
-                    s.enabled, s.violation_count);
+                println!(
+                    "{} [{}] {} enabled={} violations={}",
+                    s.id,
+                    s.sensor_type.as_str(),
+                    s.human_value(),
+                    s.enabled,
+                    s.violation_count
+                );
             }
         }
         "add" => {
@@ -94,7 +99,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
         "threshold" => {
             if args.len() < 5 {
-                eprintln!("Usage: {} threshold <id> <min|max|critmin|critmax> <value>", args[0]);
+                eprintln!(
+                    "Usage: {} threshold <id> <min|max|critmin|critmax> <value>",
+                    args[0]
+                );
                 process::exit(1);
             }
             let value: i64 = args[4].parse()?;
@@ -118,8 +126,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
         "alerts" => {
             for (s, level) in mgr.alerting_sensors() {
-                println!("{} [{}] {} value={}", s.id, level == sigmaos_sensor_manager::AlertLevel::Critical,
-                    s.label, s.human_value());
+                println!(
+                    "{} [{}] {} value={}",
+                    s.id,
+                    level == sigmaos_sensor_manager::AlertLevel::Critical,
+                    s.label,
+                    s.human_value()
+                );
             }
         }
         "history" => {
@@ -143,9 +156,15 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         "stats" => {
             println!("Sensor Statistics:");
             println!("  Total sensors: {}", mgr.sensors.len());
-            println!("  Enabled: {}", mgr.sensors.values().filter(|s| s.enabled).count());
+            println!(
+                "  Enabled: {}",
+                mgr.sensors.values().filter(|s| s.enabled).count()
+            );
             println!("  Alerting: {}", mgr.alerting_sensors().len());
-            println!("  Total violations: {}", mgr.sensors.values().map(|s| s.violation_count).sum::<u64>());
+            println!(
+                "  Total violations: {}",
+                mgr.sensors.values().map(|s| s.violation_count).sum::<u64>()
+            );
             if let Some(avg) = mgr.average_by_type(&SensorType::Temperature) {
                 println!("  Avg temperature: {:.1}°C", avg / 1000.0);
             }

@@ -223,7 +223,12 @@ impl SensorManager {
             }
         }
 
-        Ok(Self { sensors, history, enabled, state_path })
+        Ok(Self {
+            sensors,
+            history,
+            enabled,
+            state_path,
+        })
     }
 
     /// Persists state to disk.
@@ -276,7 +281,11 @@ impl SensorManager {
     }
 
     /// Updates a sensor reading, records history, returns alert level.
-    pub fn update_sensor(&mut self, id: &str, value: i64) -> Result<Option<AlertLevel>, SensorError> {
+    pub fn update_sensor(
+        &mut self,
+        id: &str,
+        value: i64,
+    ) -> Result<Option<AlertLevel>, SensorError> {
         let sensor = self
             .sensors
             .get_mut(id)
@@ -339,7 +348,12 @@ mod tests {
     use tempfile::tempdir;
 
     fn sensor(id: &str) -> Sensor {
-        Sensor::new(id.to_string(), format!("Sensor {}", id), SensorType::Temperature).unwrap()
+        Sensor::new(
+            id.to_string(),
+            format!("Sensor {}", id),
+            SensorType::Temperature,
+        )
+        .unwrap()
     }
 
     #[test]
