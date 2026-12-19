@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sensor-manager-maintenance
-description: Maintain SigmaOS-sensor-manager (system): Hardware sensor monitoring
+description: "Maintain SigmaOS-sensor-manager (system): Hardware sensor monitoring"
 ---
 
 # SigmaOS-sensor-manager Maintenance & Parity Skill
