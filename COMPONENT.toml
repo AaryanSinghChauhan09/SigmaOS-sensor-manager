@@ -7,3 +7,6 @@ category = "hardware"
 provides = ["sensors", "threshold-alerts"]
 depends = []
 entrypoint = "sigmaos-sensor-manager"
+
+[maturity]
+status = "implemented"
