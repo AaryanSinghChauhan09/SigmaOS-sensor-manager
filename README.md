@@ -29,6 +29,6 @@ sigmaos-sensor-manager path
 
 ## See Also
 
-- [SigmaOS-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor)
-- [SigmaOS-thermal-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager)
-- [SigmaOS-battery-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-battery-manager)
+- [SigmaOS-system-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor) — System monitor for SigmaOS
+- [SigmaOS-thermal-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager) — Thermal management and fan control
+- [SigmaOS-battery-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-battery-manager) — Battery monitoring and power management
