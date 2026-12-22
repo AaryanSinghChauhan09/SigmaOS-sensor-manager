@@ -6,7 +6,7 @@ Hardware sensor monitoring
 
 SigmaOS-sensor-manager is a SigmaOS component. **Category:** hardware
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-sensor-manager`
 
 **Depends on:** (none)
 

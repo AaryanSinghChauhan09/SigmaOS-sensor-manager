@@ -8,5 +8,9 @@ provides = ["sensors", "threshold-alerts"]
 depends = []
 entrypoint = "sigmaos-sensor-manager"
 
+[contract]
+provides = ["sigmaos-sensor-manager"]
+depends_on = []
+
 [maturity]
 status = "implemented"
