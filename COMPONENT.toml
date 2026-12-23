@@ -5,12 +5,10 @@ version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
 category = "hardware"
-provides = ["sensors", "threshold-alerts"]
-depends = []
 entrypoint = "sigmaos-sensor-manager"
 
 [contract]
-provides = ["sigmaos-sensor-manager"]
+provides = ["sigmaos-sensor-manager", "sensors", "threshold-alerts"]
 depends_on = []
 
 [maturity]
