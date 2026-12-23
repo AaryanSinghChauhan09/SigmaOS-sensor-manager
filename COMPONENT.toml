@@ -1,5 +1,5 @@
 [component]
-name = "sensor-manager"
+name = "SigmaOS-sensor-manager"
 description = "Hardware sensor monitoring"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
